@@ -1,0 +1,8 @@
+package_name: "express"
+repo_url: "https://github.com/expressjs/express"
+test_mode: true
+output_file: "graph.png"
+ascii_mode: true
+filter_packages:
+  - "body-parser"
+  - "cookie-parser"
